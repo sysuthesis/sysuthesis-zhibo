@@ -1,5 +1,12 @@
 SYSUTHESIS
 ==========
+
+[SYSUThesis 模板合集](https://github.com/sysuthesis?tab=repositories) · [原仓库 zhibo/sysuthesis](https://github.com/zhibo/sysuthesis)
+
+**示例入口**　[bachelor/sample.tex](bachelor/sample.tex)。硕士示例入口为 [master/sample.tex](master/sample.tex)，正文在 chap 目录。编译前请检查 `ulem.sty` 是否可用。
+
+本仓库保留上游版本，属于非官方模板。提交前请核对所在学院和年级的格式要求。
+
    
 _SYSUTHESIS_ 是基于[PKUTHSS](http://www.ctan.org/pkg/pkuthss "about pkuthss")编写的中山大学论文模板，目前主要是修改了封面，
 包括 _本科_ 和 _硕士_ 两个版本，分别在 _bachelor_ 和 _master_ 两个目录。
