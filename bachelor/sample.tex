@@ -12,12 +12,12 @@
 % 调出。
 
 % 在黑白打印时彩色链接可能变成浅灰色，此时可将“colorlinks”改为“nocolorlinks”。
-\documentclass[UTF8, colorlinks, notocbibind]{pkuthss}
+\documentclass[UTF8, noextra, notocbibind]{pkuthss}
 
 % 使用 biblatex 排版参考文献，并规定其格式。
-\usepackage[backend = biber, style = sysu, utf8]{biblatex}
+\usepackage[backend = biber, style = gb7714-2015]{biblatex}
 % 使得打字机粗体可以被使用。
-\usepackage{lmodern}
+\usepackage{lmodern,xcolor}
 % 产生 originauth.tex 里的 \square。
 \usepackage{amssymb}
 % 提供 Verbatim 环境和 \VerbatimInput 命令。
@@ -61,6 +61,7 @@
 
 %\includeonly{chap/chap1, chap/chap2}
 
+\providecommand{\specialchap}[1]{\chapter*{#1}\addcontentsline{toc}{chapter}{#1}}
 \begin{document}
 	% 以下为正文之前的部分。
 	\frontmatter

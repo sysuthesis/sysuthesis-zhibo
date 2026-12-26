@@ -7,7 +7,16 @@ SYSUTHESIS
 
 本仓库保留上游版本，属于非官方模板。提交前请核对所在学院和年级的格式要求。
 
-   
+## 统一 Docker 编译
+
+在仓库根目录使用 Docker 和 POSIX shell（macOS、Linux 或 WSL）。首次运行会自动拉取[公共镜像](https://github.com/sysuthesis/texlive)。也可按镜像仓库的说明本地构建。
+
+```sh
+./build-docker
+```
+
+源码只读挂载，容器断网编译，成功后将 PDF 写入 `build/`。输出 `bachelor.pdf` 和 `master.pdf`。请保留 Git 符号链接。原仓库没有提供 pkuthss-extra.sty，当前示例使用 noextra 和 gb7714-2015 文献样式。
+
 _SYSUTHESIS_ 是基于[PKUTHSS](http://www.ctan.org/pkg/pkuthss "about pkuthss")编写的中山大学论文模板，目前主要是修改了封面，
 包括 _本科_ 和 _硕士_ 两个版本，分别在 _bachelor_ 和 _master_ 两个目录。
 

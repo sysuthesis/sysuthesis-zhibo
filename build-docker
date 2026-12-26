@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+image=${SYSU_TEX_IMAGE:-ghcr.io/sysuthesis/texlive:debian13}
+mkdir -p build
+compile() {
+    docker run --rm --network none --cap-drop ALL --security-opt no-new-privileges \
+        --user "$(id -u):$(id -g)" -v "$PWD:/src:ro" -v "$PWD/build:/out" \
+        "$image" sysu-build "$@"
+}
+compile --output bachelor.pdf bachelor/sample.tex
+compile --output master.pdf master/sample.tex

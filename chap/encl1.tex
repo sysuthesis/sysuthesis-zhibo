@@ -27,10 +27,11 @@
 		]{pkuthss-utf8.def}
 
 		\subsection{\texttt{pkuthss-extra.sty}}
+		\IfFileExists{pkuthss-extra.sty}{%
 		\VerbatimInput[
 			frame = lines, fontsize = {\footnotesize}, tabsize = 2,
 			baselinestretch = 1, firstline = 25, numbers = left
-		]{pkuthss-extra.sty}
+		]{pkuthss-extra.sty}}{当前版本未附带该可选宏包。}
 
 	\section{pkuthss 说明（示例）文档的源代码}
 
